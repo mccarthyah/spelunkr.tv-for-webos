@@ -1,0 +1,13 @@
+{
+  "id": "tv.spelunkr.unofficial",
+  "version": "0.1.0",
+  "vendor": "Independent project",
+  "type": "web",
+  "main": "index.html",
+  "title": "Spelunkr",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "resolution": "1920x1080",
+  "iconColor": "#180c39",
+  "splashColor": "#180c39"
+}
